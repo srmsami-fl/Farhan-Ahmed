@@ -1,6 +1,6 @@
 # Farhan Ahmed | Digital Marketer Portfolio Website
 
-A fast, responsive, multi-page portfolio website for **Farhan Ahmed (ফারহান আহমেদ)**, a freelance digital marketer, web designer, SEO and YouTube SEO specialist from **Gaibandha, Bangladesh**. Built with HTML5, CSS3, JavaScript and Bootstrap 5. 123456789-123456789-+-+-+
+A fast, responsive, multi-page portfolio website for **Farhan Ahmed (ফারহান আহমেদ)**, a freelance digital marketer, web designer, SEO and YouTube SEO specialist from **Gaibandha, Bangladesh**. Built with HTML5, CSS3, JavaScript and Bootstrap 5. 123456789-123456789-+-+-+-
 
 ## About Farhan
 Freelancing since 2024 and still working today. Farhan helps small businesses, creators and startups grow online. He is known for his polite, soft-spoken and clear client communication.
